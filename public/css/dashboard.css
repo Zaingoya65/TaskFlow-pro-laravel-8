@@ -1,0 +1,23 @@
+
+
+/* Footer */
+.footer {
+    background-color: #fff;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+
+}
+
+.logo span {
+    font-size: 0.8rem;
+
+}
